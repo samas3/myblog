@@ -26,6 +26,7 @@ hideMeta = true
 - **[MC](https://github.com/samas3/MC)** — Minecraft 工具集（MCH / MCTest）
 - **[jsmacros-chinese-doc](https://github.com/samas3/jsmacros-chinese-doc)** — JSMacros 与 ClientCommands 中文文档（弃坑）
 - **[video-in-chat](https://github.com/samas3/video-in-chat)** — 在 MC 聊天栏中播放视频的模组
+- **[PCL2](https://github.com/samas3/PCL2)** — PCL2 [事件](https://www.bilibili.com/opus/1261223966885806086)之前可下载版本分支
 
 ### 浏览器 / 网页工具
 
@@ -39,3 +40,4 @@ hideMeta = true
 - **[JSOverride](https://github.com/samas3/JSOverride)** — JS 覆盖工具
 - **[SmartDog](https://github.com/samas3/SmartDog)** — Jupyter Notebook 学习项目
 - **[lx-music-mobile](https://github.com/samas3/lx-music-mobile)** — LX Music fork
+- **[NicTray](https://github.com/samas3/NicTray)** — 有线网卡管理工具
