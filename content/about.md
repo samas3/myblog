@@ -7,6 +7,8 @@ hideMeta = true
 
 以理性解构世界，让 AI 带来爱；以人本约束技术，让爱不被算法替代。
 
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=samas3)](https://github.com/stats-organization/github-stats-extended)
+
 ## 我的仓库
 
 ### 本博客与站点
@@ -34,10 +36,14 @@ hideMeta = true
 - **[bb-editor](https://github.com/samas3/bb-editor)** — BasketBros 角色编辑器
 - **[WeFlow](https://github.com/samas3/WeFlow)** — WeFlow fork
 
+## 辅助插件
+- **[hornex.pro](https://github.com/samas3/hornex.pro)** — Hornex.PRO 辅助插件
+- **[JSOverride](https://github.com/samas3/JSOverride)** — JS 覆盖工具
+- **[image-generation-mcp](https://github.com/samas3/image-generation-mcp)** — VS Code 图片生成 MCP
+
 ### 其他
 
 - **[Netease_url](https://github.com/samas3/Netease_url)** — 网易云音乐 URL 处理工具
-- **[JSOverride](https://github.com/samas3/JSOverride)** — JS 覆盖工具
 - **[SmartDog](https://github.com/samas3/SmartDog)** — Jupyter Notebook 学习项目
 - **[lx-music-mobile](https://github.com/samas3/lx-music-mobile)** — LX Music fork
 - **[NicTray](https://github.com/samas3/NicTray)** — 有线网卡管理工具
