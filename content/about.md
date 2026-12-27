@@ -31,20 +31,25 @@ hideMeta = true
 
 ### 实用工具
 
-- **[basketbros-ce](https://github.com/samas3/basketbros-ce)** — BasketBros Community Edition
-- **[bb-editor](https://github.com/samas3/bb-editor)** — BasketBros 角色编辑器
 - **[WeFlow](https://github.com/samas3/WeFlow)** — WeFlow fork
+- **[lx-music-mobile](https://github.com/samas3/lx-music-mobile)** — LX Music Plus
 - **[NicTray](https://github.com/samas3/NicTray)** — 有线网卡管理工具
 - **[rollcall_rebuild](https://github.com/samas3/rollcall_rebuild)** — 抽号软件复刻
 
-### 辅助插件
+### 辅助工具
 
-- **[hornex.pro](https://github.com/samas3/hornex.pro)** — Hornex.PRO 辅助插件
 - **[JSOverride](https://github.com/samas3/JSOverride)** — JS 覆盖工具
 - **[image-generation-mcp](https://github.com/samas3/image-generation-mcp)** — VS Code 图片生成 MCP
-
-### 其他
-
 - **[Netease_url](https://github.com/samas3/Netease_url)** — 网易云音乐 URL 处理工具
+
+### 娱乐
+
+- **[hornex.pro](https://github.com/samas3/hornex.pro)** — Hornex.PRO 辅助插件
+- **[basketbros-ce](https://github.com/samas3/basketbros-ce)** — BasketBros Community Edition
+- **[bb-editor](https://github.com/samas3/bb-editor)** — BasketBros 角色编辑器
+
+### 学习
+
 - **[SmartDog](https://github.com/samas3/SmartDog)** — Jupyter Notebook 学习项目
-- **[lx-music-mobile](https://github.com/samas3/lx-music-mobile)** — LX Music fork
+- **[QHFZCamp](https://github.com/samas3/QHFZCamp)** — 清华附中“极智挑战”训练营
+- **[guahao](https://github.com/samas3/guahao)** — 挂号游戏模拟
