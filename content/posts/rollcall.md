@@ -50,5 +50,5 @@ title = '点名器复刻'
 8. 打开原来 exe 的压缩包结构，在 `.rsrc` 目录下找到 ico 文件，用 Resource Hacker 等软件添加图标
 
 ## 踩坑
-- AI 生成的源代码中错误导入了 TsWebLabel（实际在 TsLabel 中）
+- AI 生成的源代码中错误导入了 TsWebLabel（实际在 TsLabel 中，这一步可以把 AlphaControls 源码也给 AI 分析）
 - SpeechLib 报 Access Violation：项目 dfm 中未初始化 SpVoice 对象，导致访问空地址
